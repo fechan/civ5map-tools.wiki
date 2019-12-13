@@ -5,6 +5,7 @@ On Linux, DLC folders are here:
 
 | Folder name   | DLC name                      | Release date | Has maps | civ5map version |
 |---------------|-------------------------------|--------------|----------|-----------------|
+| BASE GAME     | BASE GAME                     | 21 Sep 2010  | y        | B & 7           |
 | dlc_01        |                               |              | n        |                 |
 | dlc_02        |                               |              | n        |                 |
 | dlc_03        |                               |              | n        |                 |
