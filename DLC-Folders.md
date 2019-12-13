@@ -1,6 +1,8 @@
 On Linux, DLC folders are here:
 `~/.steam/steam/steamapps/common/Sid Meier's Civilization V/steamassets/assets/dlc/`
 
+**Base game maps are stored in `assets/maps/`**
+
 | Folder name   | DLC name                      | Release date | Has maps | civ5map version |
 |---------------|-------------------------------|--------------|----------|-----------------|
 | dlc_01        |                               |              | n        |                 |
